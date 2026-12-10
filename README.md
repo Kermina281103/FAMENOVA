@@ -1,3 +1,7 @@
+<img width="1021" height="408" alt="AdminDashboard" src="https://github.com/user-attachments/assets/5c2ef9cb-a739-4961-a95a-9d8bfc054816" />
+<img width="1021" height="408" alt="Prescriptions02" src="https://github.com/user-attachments/assets/55977365-be9e-45c6-b0ad-89a4c2da3f56" />
+<img width="1021" height="408" alt="Prescriptions" src="https://github.com/user-attachments/assets/e7e76054-8251-48b8-a0f1-9890afa4eb29" />
+<img width="1021" height="408" alt="Categories" src="https://github.com/user-attachments/assets/bada2c93-70c5-41e4-86b5-30db1705c0a2" />
 # Famenova API
 
 ASP.NET Core Web API for **Famenova**, a pharmacy management and online pharmacy system: medicine catalog with stock by batch, customer orders with online payment, and prescription orders reviewed by a pharmacist.
